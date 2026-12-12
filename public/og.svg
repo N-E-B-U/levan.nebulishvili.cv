@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f3f2f2"/>
+  <g font-family="Georgia, 'Source Serif 4', serif" font-weight="600">
+    <text x="64" y="80" font-size="22" fill="#605d5d">Tbilisi, Georgia — Live edition</text>
+    <g font-size="150" letter-spacing="-5">
+      <text x="60" y="280" fill="#4CC9F0" style="mix-blend-mode:multiply">Levan</text>
+      <text x="66" y="283" fill="#F72585" style="mix-blend-mode:multiply">Levan</text>
+      <text x="63" y="286" fill="#7209B7" style="mix-blend-mode:multiply">Levan</text>
+      <text x="63" y="283" fill="#201e1d">Levan</text>
+      <text x="60" y="430" fill="#4CC9F0" style="mix-blend-mode:multiply">Nebulishvili</text>
+      <text x="66" y="433" fill="#F72585" style="mix-blend-mode:multiply">Nebulishvili</text>
+      <text x="63" y="436" fill="#7209B7" style="mix-blend-mode:multiply">Nebulishvili</text>
+      <text x="63" y="433" fill="#201e1d">Nebulishvili</text>
+    </g>
+    <text x="64" y="520" font-size="36" fill="#3A0CA3" font-style="italic">Entrepreneur · IT Project Manager · Startup Mentor</text>
+    <text x="64" y="572" font-size="26" fill="#444141">Working at the intersection of AI, product, and innovation.</text>
+  </g>
+</svg>
