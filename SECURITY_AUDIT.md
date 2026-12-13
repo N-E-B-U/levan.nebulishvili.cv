@@ -51,4 +51,34 @@ After each fix commit:
 
 ### Verification log
 
-_(filled in by the verification step)_
+Run date: 2026-12-13, branch `security-audit`.
+
+| ID | Before | After | Status |
+|----|--------|-------|--------|
+| SA-01 | 8 advisories (1 critical, 3 high, 3 moderate, 1 low) on astro@5.1.1 toolchain | 4 moderate advisories, none reachable in this project's inputs (static output, no node adapter, no dynamic tags, trusted SVG inputs); clearing them requires astro ≥ 7.5.1 which requires Node ≥ 22.23.4 (see M-6). | Partially fixed |
+| SA-02 | No security headers in `vercel.json`. | HSTS, CSP (strict `script-src` with sha256 of inline JSON-LD; `style-src 'self' 'unsafe-inline'`; `frame-ancestors 'none'`; `object-src 'none'`), X-Content-Type-Options, X-Frame-Options, Referrer-Policy, Permissions-Policy, COOP, CORP; PDF route gets explicit `Content-Type` + `Content-Disposition: attachment`. | Fixed in code — **needs deploy to take effect (M-1)** |
+| SA-03 | 5 external anchors with `rel="noopener"`. | All 5 updated to `rel="noopener noreferrer"` (verified in built `dist/index.html`). | Fixed |
+| SA-04 | `set:html` JSON-LD sink. | No code change; documented. The JSON-LD now has a stable sha256 hash that CSP's `script-src` pins — any future tampering with the data flowing in would break the page under CSP (defence-in-depth). | No change needed |
+| SA-05 | PDF carries Canva metadata. | No change; documented. | No change needed |
+| SA-06 | Email / phone exposed. | Accepted by owner. | Accepted |
+| SA-07 | PDF is crawlable via `/`. | Accepted. | Accepted |
+| SA-08–SA-10 | n/a. | n/a. | n/a |
+
+Final tool outputs:
+- `npm audit`: **4 moderate** (was 8; critical, all high, and the low cleared).
+- `npm run build`: succeeds in ~1.3s with astro 7.3.8.
+- Built HTML: `rel` attribute audit shows `5 rel="noopener noreferrer"` plus the icon/canonical/stylesheet rels (no stray `rel="noopener"` alone remains).
+
+### Manual-action checklist (hand off to owner)
+
+- [ ] **M-1** Merge `security-audit` → `master` and redeploy on Vercel so SA-02 headers go live.
+- [ ] **M-4** After deploy, verify with:
+  - `curl -sI https://levan-nebulishvili.vercel.app/` — check all 8 headers from SA-02 are present.
+  - `https://securityheaders.com/?q=levan-nebulishvili.vercel.app` — should score A/A+.
+  - `https://observatory.mozilla.org/analyze/levan-nebulishvili.vercel.app` — should score A/B+.
+  - `https://www.ssllabs.com/ssltest/analyze.html?d=levan-nebulishvili.vercel.app` — Vercel default TLS is A.
+- [ ] **M-6 (optional)** Bump local Node to ≥ 22.23.4 and run `npm install astro@latest && npm audit` to clear the remaining 4 moderate advisories. Vercel's build environment already satisfies the engine requirement.
+- [ ] Browser smoke-test on the deployed site: open DevTools → Console; confirm **no CSP violations** on page load, hero animations, teletype typing, ticker, glitch hovers, PDF download, LinkedIn/WhatsApp link clicks.
+- [ ] (Optional, M-5) Strip PDF metadata on next CV export.
+
+Nothing was deleted, no history was rewritten, no hosting/DNS settings were changed. All four commits sit on the `security-audit` branch; `master` is untouched until you merge.
