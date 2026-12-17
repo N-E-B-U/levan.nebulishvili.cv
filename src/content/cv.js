@@ -189,20 +189,6 @@ export const DATA = {
       desc:
         'AI-powered student social platform (React Native / Expo app, Railway backend) connecting university students across Georgia.',
     },
-    {
-      name: 'Nebula Ventures',
-      url: 'Tbilisi',
-      href: '#experience',
-      desc:
-        '5 properties, 50 rooms, 6 booking platforms, 3,000+ bookings per year — with n8n automation for guest messaging and competitor rate monitoring.',
-    },
-    {
-      name: 'Multiterm',
-      url: 'multiterm.iliauni.edu.ge',
-      href: 'https://multiterm.iliauni.edu.ge',
-      desc:
-        'Multi-term dictionary platform, delivered in 11 months with a 5-person Agile team at UniLab.',
-    },
   ],
   eduTitle: 'Education',
   edu: [
