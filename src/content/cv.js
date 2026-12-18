@@ -60,6 +60,7 @@ export const DATA = {
     projects: 'Projects',
     skills: 'Skills',
     education: 'Education',
+    faq: 'FAQ',
     contact: 'Contact',
   },
   download: 'Download CV',
@@ -67,11 +68,11 @@ export const DATA = {
   loading: 'Setting the plates…',
   kicker: 'Tbilisi, Georgia — Live edition',
   role: 'Entrepreneur · IT Project Manager · Startup Mentor',
-  deck: 'Working at the intersection of AI, product, and innovation.',
+  deck: 'AI builder, IT project manager and startup mentor based in Tbilisi — shipping AI agents, automations, and products from concept to launch.',
   fig3: 'Fig. 2 — Qalaqobana, one letter at a time',
   pull: 'I connect technology to real business operations.',
   about1:
-    "Entrepreneur, IT Project Manager, and Startup Mentor working at the intersection of AI, product, and innovation. Co-Founder of UNIMATE, an AI-powered student platform, and mentor at UG Startup Factory, where I help early-stage founders turn ideas into viable businesses.",
+    "Levan Nebulishvili is an entrepreneur, IT project manager, and startup mentor in Tbilisi, Georgia. Co-Founder of UNIMATE — an AI-powered platform for university students — and mentor at UG Startup Factory, where he helps early-stage founders validate ideas and build viable AI-first products. Available for consulting on AI agents, n8n automation, and product delivery.",
   about2:
     "I design and ship AI agents and AI solutions, building tech products end to end — from concept and product strategy through delivery, with modern AI tooling (n8n, OpenAI / LLM APIs, Hermes, Clawbot, grokbot, Supabase, Railway). My background spans IT project management, Agile delivery, and cross-functional team coordination.",
   about3:
@@ -88,7 +89,7 @@ export const DATA = {
       role: 'Startup Mentor',
       org: 'UG Startup Factory',
       pts: [
-        'Mentor early-stage startup teams through customer discovery, market validation, value proposition design, and business modeling.',
+        'Mentor early-stage startup teams at <a href="https://www.ug.edu.ge/en/startup-factory" target="_blank" rel="noopener noreferrer">UG Startup Factory</a> through customer discovery, market validation, value proposition design, and business modeling.',
         'Guide founders on product development and go-to-market; facilitate sessions that turn assumptions into validated next steps.',
       ],
     },
@@ -97,7 +98,7 @@ export const DATA = {
       role: 'Co-Founder',
       org: 'UNIMATE',
       pts: [
-        'Co-founded UNIMATE, an AI-powered student social platform (React Native / Expo app, Railway backend) connecting university students across Georgia.',
+        'Co-founded <a href="https://unimate.ge" target="_blank" rel="noopener noreferrer">UNIMATE</a>, an AI-powered student social platform (React Native / Expo app, Railway backend) connecting university students across Georgia.',
         'Won competitive pre-acceleration selection (UG Startup Factory).',
         'Led product from concept to launch, shipped MVP and a fully functional application.',
       ],
@@ -136,7 +137,7 @@ export const DATA = {
       role: 'ICT Project Manager',
       org: 'UniLab',
       pts: [
-        'Led a 5-person Agile team to deliver a multi-term dictionary platform (multiterm.iliauni.edu.ge), from kickoff to successful close in 11 months.',
+        'Led a 5-person Agile team to deliver a multi-term dictionary platform (<a href="https://multiterm.iliauni.edu.ge" target="_blank" rel="noopener noreferrer">multiterm.iliauni.edu.ge</a>), from kickoff to successful close in 11 months.',
       ],
     },
     {
@@ -187,20 +188,6 @@ export const DATA = {
       href: 'https://unimate.ge',
       desc:
         'AI-powered student social platform (React Native / Expo app, Railway backend) connecting university students across Georgia.',
-    },
-    {
-      name: 'Nebula Ventures',
-      url: 'Tbilisi',
-      href: '#experience',
-      desc:
-        '5 properties, 50 rooms, 6 booking platforms, 3,000+ bookings per year — with n8n automation for guest messaging and competitor rate monitoring.',
-    },
-    {
-      name: 'Multiterm',
-      url: 'multiterm.iliauni.edu.ge',
-      href: 'https://multiterm.iliauni.edu.ge',
-      desc:
-        'Multi-term dictionary platform, delivered in 11 months with a 5-person Agile team at UniLab.',
     },
   ],
   eduTitle: 'Education',
@@ -253,6 +240,31 @@ export const DATA = {
     { name: 'English', level: 'Fluent, B2', pct: '72%' },
     { name: 'Russian', level: 'Conversational, A2', pct: '38%' },
   ],
+  faqTitle: 'FAQ',
+  faq: [
+    {
+      q: 'What does Levan Nebulishvili do?',
+      a: 'Entrepreneur and IT project manager in Tbilisi, building AI agents and automations, and mentoring early-stage startups at UG Startup Factory.',
+    },
+    {
+      q: 'What is UNIMATE?',
+      a: 'An AI-powered social platform for university students in Georgia, co-founded by Levan Nebulishvili in 2025.',
+    },
+    {
+      q: 'Is Levan available for freelance or consulting?',
+      a: 'Yes — open to AI product, automation, and startup-mentorship engagements. Use the contact section below to get in touch.',
+    },
+    {
+      q: 'What tools does Levan work with?',
+      a: 'n8n, OpenAI / LLM APIs, Supabase, Railway, Claude Code, React Native / Expo.',
+    },
+    {
+      q: 'Where is Levan based?',
+      a: 'Tbilisi, Georgia — working remotely with international clients.',
+    },
+  ],
+  availability: 'Available for AI product consulting, n8n automation builds, and startup mentorship.',
+  updatedLabel: 'Updated December 2026',
   contactHead: "Let's build something that works.",
   colophon: 'Set in Source Serif 4 · Printed live in Tbilisi',
   email: 'levan.nebulishvili.1@gmail.com',

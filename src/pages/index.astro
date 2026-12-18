@@ -4,9 +4,10 @@ import '../styles/global.css';
 
 const t = DATA;
 const siteUrl = 'https://nebulishvili.cv';
-const title = `${t.first} ${t.last} — ${t.role}`;
-const description = `${t.first} ${t.last}: ${t.role}, Tbilisi. ${t.deck}`;
+const title = `${t.first} ${t.last} — AI Project Manager & Startup Mentor`;
+const description = `${t.first} ${t.last} — AI builder, IT project manager and startup mentor in Tbilisi. Co-founder of UNIMATE. See projects, experience, and get in touch.`;
 const ogImage = `${siteUrl}/og.svg`;
+const updatedISO = '2026-12-17';
 ---
 <!doctype html>
 <html lang="en">
@@ -17,9 +18,12 @@ const ogImage = `${siteUrl}/og.svg`;
     <meta name="description" content={description} />
     <meta name="theme-color" content="#f3f2f2" />
     <meta name="author" content={`${t.first} ${t.last}`} />
+    <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
     <link rel="canonical" href={siteUrl} />
 
     <meta property="og:type" content="profile" />
+    <meta property="og:site_name" content={`${t.first} ${t.last}`} />
+    <meta property="og:locale" content="en_US" />
     <meta property="og:url" content={siteUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -35,17 +39,111 @@ const ogImage = `${siteUrl}/og.svg`;
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="alternate icon" href="/favicon.ico" />
 
-    <script type="application/ld+json" set:html={JSON.stringify({
-      '@context': 'https://schema.org',
-      '@type': 'Person',
-      name: `${t.first} ${t.last}`,
-      jobTitle: t.role,
-      email: `mailto:${t.email}`,
-      telephone: t.phone,
-      url: siteUrl,
-      sameAs: [t.linkedin],
-      address: { '@type': 'PostalAddress', addressLocality: 'Tbilisi', addressCountry: 'GE' },
-    })} />
+    <script type="application/ld+json" set:html={JSON.stringify([
+      {
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': `${siteUrl}/#person`,
+        name: `${t.first} ${t.last}`,
+        alternateName: t.short,
+        url: siteUrl,
+        image: ogImage,
+        jobTitle: 'AI Project Manager & Startup Mentor',
+        description: `AI builder, IT project manager and startup mentor in Tbilisi. Co-founder of UNIMATE; mentor at UG Startup Factory.`,
+        email: `mailto:${t.email}`,
+        telephone: t.phone,
+        address: { '@type': 'PostalAddress', addressLocality: 'Tbilisi', addressCountry: 'GE' },
+        nationality: { '@type': 'Country', name: 'Georgia' },
+        knowsLanguage: ['Georgian', 'English', 'Russian'],
+        knowsAbout: [
+          'Artificial Intelligence', 'AI Agents', 'LLM Integration', 'Prompt Engineering',
+          'n8n', 'Make.com', 'Workflow Automation', 'OpenAI API', 'Supabase', 'Railway',
+          'IT Project Management', 'Product Management', 'Agile', 'Scrum',
+          'Startup Mentorship', 'Customer Discovery', 'Business Model Development',
+        ],
+        hasOccupation: [
+          { '@type': 'Occupation', name: 'IT Project Manager' },
+          { '@type': 'Occupation', name: 'Startup Mentor' },
+          { '@type': 'Occupation', name: 'AI Product Builder' },
+        ],
+        worksFor: [
+          { '@type': 'Organization', name: 'UNIMATE', url: 'https://unimate.ge' },
+          { '@type': 'Organization', name: 'Nebula Ventures' },
+          { '@type': 'Organization', name: 'UG Startup Factory' },
+        ],
+        alumniOf: [
+          { '@type': 'CollegeOrUniversity', name: 'The University of Georgia' },
+          { '@type': 'CollegeOrUniversity', name: 'Ilia State University' },
+        ],
+        award: [
+          'Winner, UG Startup Factory Pre-Acceleration Program (2024)',
+          'Winner of the Student Scientific Conference in Informatics (2025)',
+        ],
+        sameAs: [t.linkedin, 'https://unimate.ge'],
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'WebSite',
+        '@id': `${siteUrl}/#website`,
+        url: siteUrl,
+        name: `${t.first} ${t.last}`,
+        inLanguage: 'en',
+        publisher: { '@id': `${siteUrl}/#person` },
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'ProfilePage',
+        '@id': `${siteUrl}/#profilepage`,
+        mainEntity: { '@id': `${siteUrl}/#person` },
+        dateModified: updatedISO,
+      },
+      {
+        '@context': 'https://schema.org',
+        '@type': 'FAQPage',
+        mainEntity: [
+          {
+            '@type': 'Question',
+            name: 'What does Levan Nebulishvili do?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Entrepreneur and IT project manager in Tbilisi, building AI agents and automations, and mentoring early-stage startups at UG Startup Factory.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What is UNIMATE?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'An AI-powered social platform for university students in Georgia, co-founded by Levan Nebulishvili in 2025.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Is Levan Nebulishvili available for freelance or consulting?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Yes — open to AI product, automation, and startup-mentorship engagements.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'What tools does Levan work with?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'n8n, OpenAI / LLM APIs, Supabase, Railway, Claude Code, React Native / Expo.',
+            },
+          },
+          {
+            '@type': 'Question',
+            name: 'Where is Levan based?',
+            acceptedAnswer: {
+              '@type': 'Answer',
+              text: 'Tbilisi, Georgia — working remotely with international clients.',
+            },
+          },
+        ],
+      },
+    ])} />
   </head>
 
   <body>
@@ -72,6 +170,7 @@ const ogImage = `${siteUrl}/og.svg`;
         <a href="#projects">{t.nav.projects}</a>
         <a href="#skills">{t.nav.skills}</a>
         <a href="#education">{t.nav.education}</a>
+        <a href="#faq">{t.nav.faq}</a>
         <a href="#contact">{t.nav.contact}</a>
       </div>
       <div class="nav-right">
@@ -87,7 +186,7 @@ const ogImage = `${siteUrl}/og.svg`;
         <div class="kicker" data-reveal>
           {t.kicker} — <span class="clock" data-clock>—</span>
         </div>
-        <h1 class="hero-name" data-name data-glitch>{t.first}<br />{t.last}</h1>
+        <h1 class="hero-name" data-name data-glitch>{t.first}<br />{t.last}<span class="sr-only"> — AI Project Manager &amp; Startup Mentor, Tbilisi</span></h1>
       </div>
       <div class="hero-bottom">
         <div class="hero-left" data-reveal>
@@ -164,7 +263,7 @@ const ogImage = `${siteUrl}/og.svg`;
                 <h3 class="job-role">{job.role}</h3>
                 <div class="job-org">{job.org}</div>
                 <ul class="job-pts">
-                  {job.pts.map((p) => <li>{p}</li>)}
+                  {job.pts.map((p) => <li set:html={p}></li>)}
                 </ul>
               </div>
             </div>
@@ -293,13 +392,30 @@ const ogImage = `${siteUrl}/og.svg`;
         </div>
       </section>
 
-      <!-- 06 Contact -->
+      <!-- 06 FAQ -->
+      <section id="faq">
+        <div class="section-head" data-reveal>
+          <span class="section-num" data-glitch>06</span>
+          <h2>{t.faqTitle}</h2>
+        </div>
+        <div class="faq-list">
+          {t.faq.map((item) => (
+            <details class="faq-item" data-reveal>
+              <summary>{item.q}</summary>
+              <p>{item.a}</p>
+            </details>
+          ))}
+        </div>
+      </section>
+
+      <!-- 07 Contact -->
       <section id="contact">
         <div class="section-head ctc-head" data-reveal>
-          <span class="section-num" data-glitch>06</span>
+          <span class="section-num" data-glitch>07</span>
           <h2>{t.nav.contact}</h2>
         </div>
         <p class="contact-head" data-reveal>{t.contactHead}</p>
+        <p class="contact-avail" data-reveal>{t.availability}</p>
         <a class="contact-email" data-reveal data-glitch href={`mailto:${t.email}`}>{t.email}</a>
         <div class="contact-row" data-reveal>
           <a class="tel" href={t.phoneHref}>{t.phone}</a>
@@ -314,7 +430,7 @@ const ogImage = `${siteUrl}/og.svg`;
           <a class="pill pill-dl" href="/assets/Levan-Nebulishvili-CV.pdf" download="Levan-Nebulishvili-CV.pdf">{t.download} ↓</a>
         </div>
         <div class="colophon">
-          <span>© 2026 {t.first} {t.last}</span>
+          <span>© 2026 {t.first} {t.last} · <time datetime={updatedISO}>{t.updatedLabel}</time></span>
           <span class="colophon-right">{t.colophon}</span>
         </div>
       </section>
