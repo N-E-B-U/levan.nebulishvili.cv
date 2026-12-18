@@ -570,8 +570,6 @@ section { padding: clamp(96px, 12vw, 180px) 0 0; }
   gap: 12px; margin-top: 140px;
   font-size: 14px; color: var(--color-neutral-700);
 }
-.colophon-right { font-style: italic; }
-
 /* ── Scroll reveal (base state set by JS; keyed to enabled flag) ── */
 [data-reveal] {
   opacity: 0;

@@ -268,7 +268,6 @@ export const DATA = {
   availability: 'Available for AI product consulting, n8n automation builds, and startup mentorship.',
   updatedLabel: 'Updated December 2026',
   contactHead: "Let's build something that works.",
-  colophon: 'Set in Source Serif 4 · Printed live in Tbilisi',
   email: 'levan.nebulishvili.1@gmail.com',
   phone: '+995 557 762 772',
   phoneHref: 'tel:+995557762772',
