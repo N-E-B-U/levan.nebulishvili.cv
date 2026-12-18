@@ -4,13 +4,13 @@ import '../styles/global.css';
 
 const t = DATA;
 const siteUrl = 'https://nebulishvili.cv';
-const title = `${t.first} ${t.last} — AI Project Manager & Startup Mentor`;
-const description = `${t.first} ${t.last} — AI builder, IT project manager and startup mentor in Tbilisi. Co-founder of UNIMATE. See projects, experience, and get in touch.`;
+const title = `${t.first} ${t.last} | ლევან ნებულიშვილი – AI Adoption Partner`;
+const description = `ლევან ნებულიშვილი – AI Adoption Partner, Bank of Georgia. ${t.first} ${t.last}'s personal CV website.`;
 const ogImage = `${siteUrl}/og.svg`;
 const updatedISO = '2026-12-17';
 ---
 <!doctype html>
-<html lang="en">
+<html lang="ka">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -23,7 +23,7 @@ const updatedISO = '2026-12-17';
 
     <meta property="og:type" content="profile" />
     <meta property="og:site_name" content={`${t.first} ${t.last}`} />
-    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale" content="ka_GE" />
     <meta property="og:url" content={siteUrl} />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
@@ -48,8 +48,8 @@ const updatedISO = '2026-12-17';
         alternateName: t.short,
         url: siteUrl,
         image: ogImage,
-        jobTitle: 'AI Project Manager & Startup Mentor',
-        description: `AI builder, IT project manager and startup mentor in Tbilisi. Co-founder of UNIMATE; mentor at UG Startup Factory.`,
+        jobTitle: 'AI Adoption Partner',
+        description: `AI Adoption Partner at Bank of Georgia. AI builder, IT project manager and startup mentor in Tbilisi. Co-founder of UNIMATE; mentor at UG Startup Factory.`,
         email: `mailto:${t.email}`,
         telephone: t.phone,
         address: { '@type': 'PostalAddress', addressLocality: 'Tbilisi', addressCountry: 'GE' },
@@ -87,7 +87,7 @@ const updatedISO = '2026-12-17';
         '@id': `${siteUrl}/#website`,
         url: siteUrl,
         name: `${t.first} ${t.last}`,
-        inLanguage: 'en',
+        inLanguage: 'ka',
         publisher: { '@id': `${siteUrl}/#person` },
       },
       {
