@@ -176,20 +176,22 @@ export const DATA = {
   ],
   qTag: 'AI-assisted · Web game',
   qName: 'Qalaqobana',
+  qHref: 'https://qalaqobana.online/',
   q1:
     'An AI-assisted digital project bringing the traditional Georgian game Qalaqobana into an interactive online experience.',
   q2:
     'The project explores how AI tools can accelerate digital product development, transform traditional concepts into modern web applications, and make technology-driven experiences more accessible.',
   qCats: ['City', 'Country', 'River', 'Name'],
-  projects: [
-    {
-      name: 'UNIMATE',
-      url: 'unimate.ge',
-      href: 'https://unimate.ge',
-      desc:
-        'AI-powered student social platform (React Native / Expo app, Railway backend) connecting university students across Georgia.',
-    },
-  ],
+  fig4: 'Fig. 3 — UNIMATE, campus connected',
+  uTag: 'AI · Mobile app',
+  uName: 'UNIMATE',
+  uHref: 'https://unimate.ge',
+  u1:
+    'AI-powered student social platform connecting university students across Georgia — a React Native / Expo app with a Railway backend.',
+  u2:
+    'Co-founded and shipped end to end: product strategy, delivery, and AI-assisted features that help students discover peers, classes, and campus life.',
+  uCats: ['Students', 'Classes', 'Chats', 'Events'],
+  projects: [],
   eduTitle: 'Education',
   edu: [
     {
@@ -231,8 +233,8 @@ export const DATA = {
   ],
   awardsTitle: 'Awards',
   awards: [
-    { year: '2024', text: 'Winner, UG Startup Factory Pre-Acceleration Program' },
-    { year: '2025', text: 'Winner of the Student Scientific Conference in Informatics' },
+    { year: '2024', text: '<strong>Winner, UG Startup Factory Pre-Acceleration Program</strong>' },
+    { year: '2025', text: '<strong>Winner of the Student Scientific Conference in Informatics</strong> — thesis topic: impact of Artificial Intelligence (AI) on digital product development' },
   ],
   langTitle: 'Languages',
   langs: [
